@@ -1,0 +1,13 @@
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.log.*
+.DS_Store
+node_modules/
+npm-debug.log
+yarn-error.log
+bin/
+.env.local
+.next/
+cypress.env.json
